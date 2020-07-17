@@ -30,3 +30,5 @@ The duplicates.html is divided in the three sections configuration, summary and 
 [[images/DuplicatesResult.png]]
 
 The configuration contains the settings used in the analysis. The summary shows the number of duplicate code-fragments and is followed be the list of the code fragments.
+
+The header of each fragment shows it's id, the number of duplicate code lines and the number of locations, that contain this code fragment. 
