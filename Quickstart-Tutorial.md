@@ -29,6 +29,16 @@ The duplicates.html is divided in the three sections configuration, summary and 
 
 [[images/DuplicatesResult.png]]
 
-The configuration contains the settings used in the analysis. The summary shows the number of duplicate code-fragments and is followed be the list of the code fragments.
+The configuration contains the settings used in the analysis. The summary shows the number of duplicate code-fragments and is followed by the list of the code fragments.
+
+## Fragments
+
+Each fragment shows a sequence of statements, that were found more then once in the analyzed code and match the settings.
+
+[[images/Fragment.png]]
 
 The header of each fragment shows it's id, the number of duplicate code lines and the number of locations, that contain this code fragment. 
+
+If the fragment overlaps with other fragments, then the ids these fragments are listed as _Overlapping fragments_. 
+
+The table lists all the files/methods, where the sequence of statements was found. _Startline_ and _endline_ define the exact location of the code fragment in the file. _% of method_ indicated what's the percentage of duplicate code inside the method. 100% means that the complete method is duplicated.
